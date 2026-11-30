@@ -10,5 +10,4 @@ These chapters cover distinct concepts in mathematical modeling that help data s
 | [Chpt 4](HW/Chapter%204) | 4.1-4.2: Graphs and Graph Modeling <br>|
 
 ## Projects
-This project covers an application of MAT 422 for the semester.
-| [Project](Project) | Covers MAT 422 Project for the Semester <br>|
+This project covers an application of MAT 422 for the semester. [Project](Project)
